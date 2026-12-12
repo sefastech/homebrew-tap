@@ -1,18 +1,18 @@
 class Clutta < Formula
   desc "Monitor whether business workflows reach their expected completion"
   homepage "https://clutta.io"
-  version "0.2.24"
+  version "0.3.2"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/sefastech/clutta-cli-releases/releases/download/v0.2.24/clutta-darwin-arm64"
-    sha256 "aa9fb497b6779bd635416fa4382f177861d3be8361e0eef522b43451bbe025d7"
+    url "https://github.com/sefastech/clutta-cli-releases/releases/download/v0.3.2/clutta-darwin-arm64"
+    sha256 "38ab64a9be0067bcb3345ffc2c5206230404313375908983afce8f6da8afe78c"
   end
 
   on_intel do
-    url "https://github.com/sefastech/clutta-cli-releases/releases/download/v0.2.24/clutta-darwin-amd64"
-    sha256 "d3432da128659981aa7101b361a8c85432b576eb3724fabda27a518c3400917a"
+    url "https://github.com/sefastech/clutta-cli-releases/releases/download/v0.3.2/clutta-darwin-amd64"
+    sha256 "f3e8e4d21c7c718f1b2c671755940417941ef554de8cb3316ced3ee43c189526"
   end
 
   def install
